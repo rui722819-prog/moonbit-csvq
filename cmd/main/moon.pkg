@@ -1,0 +1,5 @@
+import {
+  "rui722819-prog/moonbit-csvq" @lib,
+}
+
+pkgtype(kind: "executable")

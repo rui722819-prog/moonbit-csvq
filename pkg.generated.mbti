@@ -1,0 +1,41 @@
+// Generated file, DON'T EDIT IT
+package "rui722819-prog/moonbit-csvq"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn duplicate_rows(CsvTable) -> Int32
+
+pub fn parse_csv(String) -> CsvTable
+
+pub fn parse_number(String) -> Double?
+
+pub fn profile(CsvTable) -> Array[ColumnProfile]
+
+pub fn report_markdown(CsvTable) -> String
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug)
+pub struct ColumnProfile {
+  name : String
+  empty : Int32
+  numeric : Int32
+  min : Double
+  max : Double
+  sum : Double
+}
+
+#derive(Eq, @debug.Debug)
+pub struct CsvTable {
+  header : Array[String]
+  rows : Array[Array[String]]
+  ragged : Array[Int32]
+}
+
+// Type aliases
+
+// Traits
